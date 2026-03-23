@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">FirebaseDemo</string>
+    <string name="hint_title">Títol</string>
+    <string name="hint_content">Contingut</string>
+    <string name="label_important">Important</string>
+    <string name="btn_add">Afegir nota</string>
+    <string name="title_edit_note">Editar nota</string>
+    <string name="save">Guardar</string>
+    <string name="delete">Eliminar</string>
+    <string name="cancel">Cancel·lar</string>
+</resources>

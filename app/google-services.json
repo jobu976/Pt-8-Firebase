@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "62981486606",
+    "project_id": "androidstudio-9ec41",
+    "storage_bucket": "androidstudio-9ec41.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:62981486606:android:82238f8a3d609d8a71645f",
+        "android_client_info": {
+          "package_name": "com.example.firebasedemo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBXkdCRPEzCw6McaLOq48nR00FJbjpD7vY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
